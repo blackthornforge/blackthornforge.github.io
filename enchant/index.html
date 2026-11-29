@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enchanting (Preview) | Ashes of Thornfield</title>
+<meta name="description" content="Preview of the upcoming Enchant system at the Blacksmith in Ashes of Thornfield: change one property on a Magic or Rare item, keep the rest. How it works, costs, and how to give feedback.">
+<link rel="canonical" href="https://blackthornforge.github.io/enchant/">
+<meta property="og:title" content="Enchanting (Preview) | Ashes of Thornfield">
+<meta property="og:description" content="Change one property on a Rare item and keep the rest. Rules, costs, and a call for feedback.">
+<meta property="og:image" content="https://blackthornforge.github.io/img/enchant_choose.jpg">
+<meta property="og:url" content="https://blackthornforge.github.io/enchant/">
+<meta name="theme-color" content="#0d0a08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0a08; --bg2:#14100c; --panel:#1a140f; --line:#3a2e22; --line2:#5a4630;
+  --gold:#e8c37a; --gold2:#b8904a; --text:#e9e1d4; --dim:#a89a87;
+  --rare:#f0d860; --magic:#8fb4ff; --ench:#c79bff; --bad:#ff8a70;
+  --serif:Cinzel,"Trajan Pro",Georgia,serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:10;background:rgba(13,10,8,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(58,46,34,.6)}
+.top .wrap{max-width:1120px;display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--gold);text-decoration:none;font-size:17px;letter-spacing:.04em;white-space:nowrap}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a{color:var(--dim);text-decoration:none;font-size:15px}
+.nav a:hover{color:var(--text)}
+.nav .cta{color:#1a120a;background:var(--gold);padding:6px 13px;border-radius:6px;font-weight:700}
+@media (max-width:720px){.nav a:not(.cta){display:none}}
+header.page{padding:36px 0 4px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin:0 0 6px}
+h1{font-family:var(--serif);color:var(--gold);font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 10px}
+.badge{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#1a120a;background:var(--ench);border-radius:999px;padding:3px 10px;font-weight:700;vertical-align:middle;margin-left:6px}
+.lead{color:var(--dim);margin:0}
+h2{font-family:var(--serif);color:var(--gold);font-size:24px;margin:38px 0 10px}
+h3{font-family:var(--serif);color:var(--text);font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}
+.dim{color:var(--dim)}
+.ench{color:var(--ench);font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
+.steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#1a120a;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-size:15px;color:var(--dim)}
+.card b{color:var(--text);display:block;font-size:16px;margin-bottom:3px}
+figure{margin:16px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line2);border-radius:10px;display:block}
+figcaption{font-size:13px;color:var(--dim);margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}
+th{color:var(--gold2);font-weight:600;text-align:left;padding:7px 8px;border-bottom:1px solid var(--line2)}
+td{padding:7px 8px;border-bottom:1px solid rgba(58,46,34,.6);font-variant-numeric:tabular-nums;vertical-align:top}
+.tblwrap{overflow-x:auto}
+.note{background:rgba(199,155,255,.08);border:1px solid rgba(199,155,255,.35);border-radius:10px;padding:12px 15px;color:var(--text);font-size:15px;margin:14px 0}
+.ask{background:var(--panel);border:1px solid var(--gold2);border-radius:12px;padding:18px 18px 8px;margin:18px 0}
+.ask ol{margin:8px 0 12px;padding-left:22px}
+.ask li{margin-bottom:6px}
+.btn{display:inline-block;background:var(--gold);color:#1a120a;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:8px;margin:4px 8px 10px 0}
+.btn.alt{background:transparent;color:var(--gold);border:1px solid var(--gold2)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--dim);font-size:14px;margin-top:40px}
+footer .wrap{max-width:1120px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">Blackthorn Forge</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../item-stats/">Rare Stats</a>
+      <a href="../uniques-sets/">Uniques &amp; Sets</a>
+      <a href="https://discord.gg/8zEcfuR9n">Discord</a>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield">Play free</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <header class="page">
+    <p class="eyebrow">Ashes of Thornfield · Coming next update</p>
+    <h1>Enchanting <span class="badge">Preview</span></h1>
+    <p class="lead">A new option at the Blacksmith: pick <b>one property</b> on a Magic or Rare item, change it, and <b>keep the rest</b>. No more losing a great Crit Damage roll just to fix one bad line. Numbers on this page can still change — we want your feedback first.</p>
+  </header>
+
+  <figure>
+    <img src="../img/enchant_pick.jpg" alt="Enchant window: a Rare ring with five properties, each showing its tier and range, and the cost to enchant the selected line" width="1000" height="640" loading="eager">
+    <figcaption>The Enchant window. Each line shows its tier and range, so you know if it is worth changing.</figcaption>
+  </figure>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>At the Blacksmith, pick a <b>Magic</b> or <b>Rare</b> item and press <span class="ench">Enchant</span>.</li>
+    <li>Tap the property you want to change. You see its tier (e.g. <i>tier 2/4, 21-30</i>) and the cost.</li>
+    <li>Pay gold + a few gems. The game shows <b>two new options</b>.</li>
+    <li>Pick one of them, or <b>keep the current line</b>. Keeping still counts as one enchant.</li>
+  </ol>
+  <figure>
+    <img src="../img/enchant_choose.jpg" alt="Choose one: two new properties and a Keep current button" width="1000" height="400" loading="lazy">
+    <figcaption>Two new options, or keep what you had.</figcaption>
+  </figure>
+
+  <h2>The rules</h2>
+  <div class="cards">
+    <div class="card"><b>One line per item</b>Once you enchant a line, that item can only enchant <i>that same line</i> again (as many times as you like). All other lines stay locked.</div>
+    <div class="card"><b>A second line on 4-5 stat items</b>Rare items with 4 or 5 properties can unlock <span class="ench">one more</span> enchanted line. It costs more and <b>can't roll the top tier</b>.</div>
+    <div class="card"><b>Same rules as drops</b>New options follow the item's level and slot, the same kind (prefix / suffix), and never duplicate another line. You <i>can</i> get the same stat back with a new value.</div>
+    <div class="card"><b>Reforge resets it</b>Reforge still rerolls the whole item. It removes all enchants, unlocks every line and resets the price (you get a warning first).</div>
+    <div class="card"><b>Not on Uniques or Sets</b>Uniques and Set items keep their fixed identity.</div>
+    <div class="card"><b>Marked everywhere</b>Enchanted lines show a <span class="ench">✦</span> in item tooltips, in your bag and stash.</div>
+  </div>
+
+  <h2>Cost</h2>
+  <h3>Gold</h3>
+  <p>The first enchant on a line costs <b>2×</b> the item's Reforge price. Each time you enchant that line again it costs <b>1.5×</b> more, up to a cap of <b>10×</b> the first price. The second line starts at <b>5×</b> the first line's price.</p>
+  <div class="tblwrap"><table>
+    <thead><tr><th>Level 99, Rare item</th><th>1st</th><th>2nd</th><th>3rd</th><th>4th</th><th>Cap</th></tr></thead>
+    <tbody>
+      <tr><td>Reforge (whole item, unchanged)</td><td colspan="5">9,210 each time</td></tr>
+      <tr><td>Enchant, first line</td><td>18,420</td><td>27,630</td><td>41,445</td><td>62,168</td><td>184,200</td></tr>
+      <tr><td>Enchant, second line</td><td>92,100</td><td>138,150</td><td>207,225</td><td>310,838</td><td>921,000</td></tr>
+    </tbody>
+  </table></div>
+  <p class="dim">Magic items are cheaper (no Rare multiplier). Prices also scale with item / character level.</p>
+
+  <h3>Gems</h3>
+  <p>Enchanting uses your normal gems — finally a use for that pile. The <b>gem type</b> matches the property, following what each gem gives when socketed. The <b>gem quality</b> depends on the item level. It never asks for Divine gems.</p>
+  <div class="tblwrap"><table>
+    <thead><tr><th>Gem</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td>Ruby</td><td>Fire damage / resist / skills, Life, Vitality</td></tr>
+      <tr><td>Sapphire</td><td>Cold damage / resist / skills, Intelligence, Mana, Mana regen, Cast speed</td></tr>
+      <tr><td>Topaz</td><td>Lightning damage / resist / skills, Magic Find, XP, Cooldown reduction</td></tr>
+      <tr><td>Emerald</td><td>Poison damage / resist / skills, Dexterity, Move speed, Attack speed</td></tr>
+      <tr><td>Amethyst</td><td>Critical Chance, Critical Damage, Strength, Defense</td></tr>
+      <tr><td>Diamond</td><td>% Damage, Flat damage, All Resistances, +Skills</td></tr>
+      <tr><td>Skull</td><td>Life / Mana stolen, Chance to cast, Spirit, Reflexes</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tblwrap"><table>
+    <thead><tr><th>Item level</th><th>Gem quality</th><th>First line (tries 1-3 / 4-6 / 7+)</th><th>Second line</th></tr></thead>
+    <tbody>
+      <tr><td>below 50</td><td>Chipped</td><td>2 / 3 / 4</td><td>5 each</td></tr>
+      <tr><td>50-69</td><td>Flawless</td><td>2 / 3 / 4</td><td>5 each</td></tr>
+      <tr><td>70-84</td><td>Perfect</td><td>2 / 3 / 4</td><td>5 each</td></tr>
+      <tr><td>85+</td><td>Radiant</td><td>1 / 2 / 3</td><td>5 each</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Is it too strong?</h2>
+  <p>We simulated thousands of runs with the real game rules. Example: a level-99 Rare ring with Critical Damage <i>66-95%</i> + high Critical Chance, five lines.</p>
+  <div class="tblwrap"><table>
+    <thead><tr><th>Goal</th><th>Reforge only (typical)</th><th>Reforge + Enchant (typical)</th></tr></thead>
+    <tbody>
+      <tr><td>Crit Damage + Crit Chance</td><td>~1.1M gold</td><td>~0.45M gold + ~3 Radiant Amethyst</td></tr>
+      <tr><td>…plus All Resistances</td><td>~9M gold</td><td>~1.4M gold + ~11 Radiant gems</td></tr>
+    </tbody>
+  </table></div>
+  <p class="dim">"Typical" = half of players spend less, half spend more. Unlucky players can spend several times this. A perfect Rare is still a long chase — Enchant makes it a goal you can work towards instead of pure luck.</p>
+
+  <div class="ask" id="feedback">
+    <h2 style="margin-top:0">Tell us what you think</h2>
+    <p>Nothing is final. We'd love your opinion on:</p>
+    <ol>
+      <li>Is <b>one line per item</b> (two on 4-5 stat items) the right amount of control?</li>
+      <li>Are the <b>gold</b> prices and the 1.5× increase fair for how much gold you earn?</li>
+      <li>Is the <b>gem cost</b> OK? Which gem type do you think will run out first?</li>
+      <li>Should the second line be allowed to roll the top tier?</li>
+      <li>Anything confusing in the window, or anything missing?</li>
+    </ol>
+    <a class="btn" href="https://discord.com/channels/1573545253602853005/1573545509606658169">Post in #suggestions</a>
+    <a class="btn alt" href="https://discord.gg/8zEcfuR9n">Join our Discord</a>
+  </div>
+
+  <p class="dim">See also: <a href="../item-stats/">every stat a Rare item can roll</a> · <a href="../uniques-sets/">Uniques and Sets</a>.</p>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Blackthorn Forge · Enchant preview · 2026-11-29 · numbers may change before release.</span>
+    <nav aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../item-stats/">Rare Item Stats</a>
+      <a href="../uniques-sets/">Uniques and Sets</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield">Google Play</a>
+      <a href="https://apps.apple.com/app/id6836858684">App Store</a>
+      <a href="https://discord.gg/8zEcfuR9n">Discord</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
