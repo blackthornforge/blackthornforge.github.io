@@ -7,3 +7,4 @@
 - [Game guide](https://blackthornforge.github.io/dark-fantasy-android-arpg/): gameplay, classes, loot, gems, co-op, FAQ
 - [Google Play](https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield): download
 - [Privacy Policy](https://blackthornforge.github.io/privacy.html)
+- [Terms of Service](https://blackthornforge.github.io/terms.html)
