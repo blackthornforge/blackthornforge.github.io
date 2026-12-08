@@ -69,6 +69,8 @@ main{padding:20px 0 60px}
 .ln button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 .ln .t{flex:1;color:#8fb4ff;font-size:15px}
 .ln.skill .t{color:#d9c0ff}
+.ln.offc .t{opacity:.55}
+.ln .rare{font-size:11px;color:var(--dim);border:1px solid rgba(232,195,122,.3);border-radius:4px;padding:0 4px;margin-left:6px;white-space:nowrap}
 .ln .t mark{background:rgba(232,195,122,.3);color:inherit;border-radius:3px;padding:0 1px}
 .ln .il{font-size:12px;color:var(--dim);white-space:nowrap}
 .ln .ar{color:var(--gold2);font-size:12px;transition:transform .15s}
@@ -112,7 +114,7 @@ footer a{color:var(--dim)}
       <li><b>3-5 stats</b>Max 3 prefixes + 3 suffixes on one Rare.</li>
       <li><b>No duplicates</b>Never two lines of the same kind, e.g. only one Fire Resist line.</li>
       <li><b>Item level unlocks tiers</b>Higher-level monsters drop higher item levels, which unlock stronger tiers.</li>
-      <li><b>Class matters</b>Lines useless for your class roll less often. Pick your class below to hide them.</li>
+      <li><b>Class matters</b>Lines useless for your class still roll, about 5x less often. Pick your class below to dim them.</li>
     </ul>
   </header>
 
@@ -137,7 +139,7 @@ footer a{color:var(--dim)}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Blackthorn Forge · 53 stats · updated 2026-12-05 · Uniques and Sets have their own fixed stats, not listed here.</span>
+    <span>© 2026 Blackthorn Forge · 53 stats · updated 2026-12-09 · Uniques and Sets have their own fixed stats, not listed here.</span>
     <nav aria-label="Footer">
       <a href="../">Home</a>
       <a href="../uniques-sets/">Uniques and Sets</a>
@@ -190,7 +192,9 @@ function draw() {
   const q = st.q.trim().toLowerCase();
   let n = 0;
   cats().filter(c => st.slot === "all" || c.id === st.slot).forEach(c => {
-    const lines = c.lines.filter(l => (st.cls === "all" || !l.off.includes(st.cls)) && (!q || l.text.toLowerCase().includes(q)));
+    // 09/12 (Hope #51): off-class lines still roll in game (less often), so show them dimmed instead of hiding
+    const isOff = l => st.cls !== "all" && l.off.includes(st.cls);
+    const lines = c.lines.filter(l => !q || l.text.toLowerCase().includes(q)).sort((a, b) => isOff(a) - isOff(b));
     if (!lines.length) return;
     n += lines.length;
     const card = document.createElement("section"); card.className = "card";
@@ -200,7 +204,8 @@ function draw() {
       const top = l.tiers[l.tiers.length - 1];
       const il = l.tiers.length > 1 ? `best: ${top.min}-${top.max} · ilvl ${top.ilvl}` : (top.ilvl > 1 ? `ilvl ${top.ilvl}+` : "");
       const rows = l.tiers.map((t, i) => `<tr><td>${i + 1}</td><td>${t.min === t.max ? t.min : t.min + "-" + t.max}</td><td>${t.ilvl}+</td></tr>`).join("");
-      h += `<li class="ln${l.skill ? " skill" : ""}"><button type="button" aria-expanded="false"><span class="t">${hl(l.text, q)}</span><span class="il">${il}</span><span class="ar" aria-hidden="true">▶</span></button>` +
+      const off = isOff(l);
+      h += `<li class="ln${l.skill ? " skill" : ""}${off ? " offc" : ""}"><button type="button" aria-expanded="false"><span class="t">${hl(l.text, q)}${off ? '<span class="rare" title="Can still roll for this class, about 5x less often">rare for class</span>' : ""}</span><span class="il">${il}</span><span class="ar" aria-hidden="true">▶</span></button>` +
            `<div class="tiers"><table><thead><tr><th>Tier</th><th>Roll</th><th>Item level</th></tr></thead><tbody>${rows}</tbody></table><div class="kind">${l.kind === "prefix" ? "Prefix" : "Suffix"}</div></div></li>`;
     });
     card.innerHTML = h + "</ul>";
