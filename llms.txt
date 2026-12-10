@@ -8,3 +8,8 @@
 - [Google Play](https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield): download
 - [Privacy Policy](https://blackthornforge.github.io/privacy.html)
 - [Terms of Service](https://blackthornforge.github.io/terms.html)
+
+## Version 1.0 (December 2026)
+- Ashen Trials: endgame vaults built from a random seed, opened with Ash Cards; go deeper for bigger rewards or leave with your loot; Weekly Trial with a leaderboard
+- Ascension: a sixth tier for each class's strongest skills, earned inside the Trials
+- Breakable crates, treasure chests, shrines and fallen adventurers on every map; first-time tips for new heroes
