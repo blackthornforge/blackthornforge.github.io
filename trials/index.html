@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashen Trials | Ashes of Thornfield</title>
+<meta name="description" content="Ashen Trials guide for Ashes of Thornfield: Ash Cards, tiers and mods, Withdraw or Descend, the Weekly Trial leaderboard and Ascension to Tier 6.">
+<link rel="canonical" href="https://blackthornforge.github.io/trials/">
+<meta property="og:title" content="Ashen Trials | Ashes of Thornfield">
+<meta property="og:description" content="Ash Cards, Withdraw or Descend, the Weekly Trial leaderboard and Ascension to Tier 6.">
+<meta property="og:image" content="https://blackthornforge.github.io/img/trials_weekly.jpg">
+<meta property="og:url" content="https://blackthornforge.github.io/trials/">
+<meta name="theme-color" content="#0d0a08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0a08; --bg2:#14100c; --panel:#1a140f; --line:#3a2e22; --line2:#5a4630;
+  --gold:#e8c37a; --gold2:#b8904a; --text:#e9e1d4; --dim:#a89a87;
+  --rare:#f0d860; --magic:#8fb4ff; --ench:#c79bff; --bad:#ff8a70;
+  --serif:Cinzel,"Trajan Pro",Georgia,serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:10;background:rgba(13,10,8,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(58,46,34,.6)}
+.top .wrap{max-width:1120px;display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--gold);text-decoration:none;font-size:17px;letter-spacing:.04em;white-space:nowrap}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a{color:var(--dim);text-decoration:none;font-size:15px}
+.nav a:hover{color:var(--text)}
+.nav .cta{color:#1a120a;background:var(--gold);padding:6px 13px;border-radius:6px;font-weight:700}
+@media (max-width:720px){.nav a:not(.cta){display:none}}
+header.page{padding:36px 0 4px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin:0 0 6px}
+h1{font-family:var(--serif);color:var(--gold);font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 10px}
+.badge{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#1a120a;background:var(--ench);border-radius:999px;padding:3px 10px;font-weight:700;vertical-align:middle;margin-left:6px}
+.lead{color:var(--dim);margin:0}
+h2{font-family:var(--serif);color:var(--gold);font-size:24px;margin:38px 0 10px}
+h3{font-family:var(--serif);color:var(--text);font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}
+.dim{color:var(--dim)}
+.ench{color:var(--ench);font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
+.steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#1a120a;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-size:15px;color:var(--dim)}
+.card b{color:var(--text);display:block;font-size:16px;margin-bottom:3px}
+figure{margin:16px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line2);border-radius:10px;display:block}
+figcaption{font-size:13px;color:var(--dim);margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}
+th{color:var(--gold2);font-weight:600;text-align:left;padding:7px 8px;border-bottom:1px solid var(--line2)}
+td{padding:7px 8px;border-bottom:1px solid rgba(58,46,34,.6);font-variant-numeric:tabular-nums;vertical-align:top}
+.tblwrap{overflow-x:auto}
+.note{background:rgba(199,155,255,.08);border:1px solid rgba(199,155,255,.35);border-radius:10px;padding:12px 15px;color:var(--text);font-size:15px;margin:14px 0}
+.ask{background:var(--panel);border:1px solid var(--gold2);border-radius:12px;padding:18px 18px 8px;margin:18px 0}
+.ask ol{margin:8px 0 12px;padding-left:22px}
+.ask li{margin-bottom:6px}
+.btn{display:inline-block;background:var(--gold);color:#1a120a;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:8px;margin:4px 8px 10px 0}
+.btn.alt{background:transparent;color:var(--gold);border:1px solid var(--gold2)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--dim);font-size:14px;margin-top:40px}
+footer .wrap{max-width:1120px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">Blackthorn Forge</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../item-stats/">Rare Stats</a>
+      <a href="../uniques-sets/">Uniques &amp; Sets</a>
+      <a href="https://discord.gg/8zEcfuR9n">Discord</a>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield">Play free</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <header class="page">
+    <p class="eyebrow">Ashes of Thornfield · Endgame guide</p>
+    <h1>Ashen Trials <span class="badge">1.0</span></h1>
+    <p class="lead">The endgame after Ashen Reach. Spend an <b>Ash Card</b> to open a sealed vault, race the clock, then choose: take the loot home, or <b>descend</b> deeper for bigger chests. Trials are also the only place to train an <b>Ascended</b> skill to Tier 6, and every week there is one shared vault with a <b>leaderboard</b>.</p>
+  </header>
+
+  <figure>
+    <img src="../img/trials_vault.jpg" alt="A Mage standing in an open-air Trial vault of mossy ruined stone, with the trial timer and progress bar on the right" width="1280" height="576" loading="eager">
+    <figcaption>Every card opens a different vault, built from that card's seed. Some are caves, some are open ruins.</figcaption>
+  </figure>
+
+  <h2>Unlocking the Trials</h2>
+  <ol class="steps">
+    <li>Clear the story and reach <b>Ashen Reach</b> (the endgame zones after Act 3).</li>
+    <li>Defeat the boss of <b>Ashen 5</b>. A <b>Trial altar</b> appears near the entrance of Ashen 5.</li>
+    <li>Pick up <b>Ash Cards</b>. They drop in Ashen 1 to 5: rarely from normal monsters, more often from elites, and very often from Ashen bosses. Trials also give cards back, so a good run pays for the next one.</li>
+  </ol>
+
+  <h2>Ash Cards</h2>
+  <p>Cards live in their own tab at the altar. They don't take bag space and can't be dropped or traded. Each card has:</p>
+  <div class="cards">
+    <div class="card"><b>Tier</b>How strong the monsters are. Higher tier means tougher monsters, more loot and more Ascension XP.</div>
+    <div class="card"><b>Zone</b>One of the five Ashen zones. It sets the look of the vault, its monsters and its Guardian boss.</div>
+    <div class="card"><b>Rarity</b><span style="color:#d8c8a8">Common</span> has no mods. <span style="color:var(--magic)">Magic</span> has 1-2 mods. <span style="color:var(--rare)">Rare</span> has 3-4 mods and lets you take <strong style="color:var(--text)">2 chests</strong> instead of 1.</div>
+    <div class="card"><b>Mods</b>Each mod makes the vault harder (more life, faster monsters, a shorter timer...) and adds a bonus to chest rewards and Ascension XP. The altar shows the total bonus and a danger rating.</div>
+  </div>
+
+  <h3>What you can do with cards at the altar</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Action</th><th>What it does</th></tr>
+    <tr><td><b>Combine</b></td><td>5 Common cards of the same tier become 1 card of the next tier.</td></tr>
+    <tr><td><b>Make Magic</b></td><td>Turns a Common card into a Magic card with new mods.</td></tr>
+    <tr><td><b>Make Rare</b></td><td>Turns a Magic card into a Rare card. Its old mods are <b>kept</b> and new ones are added.</td></tr>
+    <tr><td><b>Reroll mods</b></td><td>Rolls new mods on a Magic or Rare card. It keeps its rarity.</td></tr>
+  </table></div>
+  <p class="dim">Upgrades cost gold plus spare Common cards of the same tier, so extra cards always have a use.</p>
+
+  <h2>A Trial run</h2>
+  <ol class="steps">
+    <li>Insert a card at the altar and enter. <b>The card is used up.</b></li>
+    <li>Fight through the rooms. Each kill fills the <b>progress bar</b>. Watch for <b>shrines</b> (short buffs, guarded) and <b>cursed chests</b> (a wave of monsters, but clearing it makes the final chests bigger).</li>
+    <li>When the bar is full, the <b>Trial Guardian</b> appears in the boss room. You have <b>8:00</b> from the start to kill it.</li>
+    <li>Pick <b>1 of 3 chests</b>: Items, Gems or Ash Cards. Clearing fast makes the chests bigger, and picking another chest still gives a few cards.</li>
+  </ol>
+  <figure>
+    <img src="../img/trials_chests.jpg" alt="Choose your reward window with three chests: 7 items, 8 gems, or 2 Ash Cards" width="920" height="440" loading="lazy">
+    <figcaption>The item chest uses the boss loot table. The higher the tier, the better your odds of Uniques and Sets.</figcaption>
+  </figure>
+
+  <h3>Withdraw or Descend?</h3>
+  <p>After the chest you choose:</p>
+  <div class="cards">
+    <div class="card"><b>Withdraw</b>Take everything in your trial stash and leave. Safe.</div>
+    <div class="card"><b>Descend</b>Go one level deeper (up to 3 times): monsters +1 tier, a fresh 3:00 clock, and the next chest is bigger.</div>
+  </div>
+  <div class="tblwrap"><table>
+    <tr><th>Depth</th><th>Monsters</th><th>Chest size</th></tr>
+    <tr><td>Base</td><td>Card tier</td><td>x1</td></tr>
+    <tr><td>Depth 1</td><td>+1 tier</td><td>x1.5</td></tr>
+    <tr><td>Depth 2</td><td>+2 tiers</td><td>x2.25</td></tr>
+    <tr><td>Depth 3 (bottom)</td><td>+3 tiers</td><td>x3.4</td></tr>
+  </table></div>
+  <figure>
+    <img src="../img/trials_descend.jpg" alt="Withdraw or Descend window: descending adds one monster tier, a 1.5 times chest and a 3 minute timer; dying while deep loses half the stash" width="860" height="370" loading="lazy">
+  </figure>
+  <div class="note"><b>The risk:</b> if you die, run out of time or leave while deep, you lose <b>half</b> of your trial stash. If you die or time out in the <b>base</b> vault, you lose the card and get nothing. Closing the game in the middle of a run also ends it.</div>
+
+  <h2>Weekly Trial and leaderboard</h2>
+  <p>Every week there is one <b>Weekly Trial</b>, pinned at the top of the altar list. It's the same vault for every player (same map, same monsters, same mods), so times can be compared fairly.</p>
+  <figure>
+    <img src="../img/trials_weekly.jpg" alt="Ashen Trials altar window with the Weekly Trial selected: tier 6, three mods, reset countdown, personal best time, Enter and Leaderboard buttons" width="1120" height="610" loading="lazy">
+    <figcaption>The Weekly Trial shows its mods, when it resets, and your best time this week.</figcaption>
+  </figure>
+  <ul>
+    <li><b>Free to enter</b> and replay as often as you like. No card is needed.</li>
+    <li><b>Your first clear each week</b> (per character) gives full rewards: loot, XP, Ascension XP and the chests (pick 2, like a Rare card). You can't descend in the Weekly Trial.</li>
+    <li><b>After that</b>, runs are for time only: no loot or XP, but a faster clear still updates your best time on the leaderboard.</li>
+    <li>The <b>leaderboard</b> ranks the fastest clears of the week. You can view everyone, or filter by class. Only your best time counts.</li>
+    <li>The week resets every <b>Monday at 00:00 UTC</b>. The zone changes each week, and the game shows a countdown.</li>
+    <li>Your time is sent only when you're online. If it fails, the game tries again later.</li>
+  </ul>
+  <div class="note">Clears that use debug tools, or are impossibly fast, are not accepted. To show you on the board, the game sends your character name, class, level, clear time and a random device code. See the <a href="../privacy.html">Privacy Policy</a>.</div>
+
+  <h2>Ascension (Tier 6)</h2>
+  <ol class="steps">
+    <li>Train <b>every skill</b> of your class (or Mage school) to <b>Lv 20</b>. The Skills panel shows how many are done and which ones are missing.</li>
+    <li>In the Skills panel press <b>Ascend</b> and pick <b>one</b> of your two row-4 ultimates. Only one skill can be ascended at a time.</li>
+    <li>That skill can now train to <b>Lv 25</b>, but levels 21-25 come <b>only from killing monsters inside the Ashen Trials</b> while the skill is on a button. Skill books and hits outside the Trials stop at Lv 20. Higher-tier cards and card mods give more Ascension XP.</li>
+    <li>At Lv 25 the skill unlocks its <b>Tier 6</b> form, a new look and new effects.</li>
+  </ol>
+  <p>+Skill gear still adds levels on top, as usual. It makes the skill stronger, but it never changes the tier. Only trained levels do.</p>
+  <div class="note"><b>Switching</b> to the other ultimate is allowed, but the old skill goes back to Lv 20 and <b>all</b> its Lv 21-25 progress is lost.</div>
+  <p>The Trials also drop their own gear: <b>7 Trial Sets</b>, one for each class and Mage school. They boost that class's ultimates and can only be found in Trial chests.</p>
+
+  <h2>Tips</h2>
+  <div class="cards">
+    <div class="card"><b>Read the mods</b>A Rare card with mods that counter your build can be harder than a higher tier. Check the danger rating first.</div>
+    <div class="card"><b>Descend when it's easy</b>If the base vault went smoothly, depth 1 is usually worth it. Withdraw before the clock gets tight.</div>
+    <div class="card"><b>Keep spare Commons</b>They pay for Magic and Rare upgrades and Combine into higher tiers.</div>
+    <div class="card"><b>Ascension needs time</b>Levels 21-25 are a long grind on purpose. Keep the ascended skill on a button every run.</div>
+  </div>
+
+  <p class="dim">Numbers on this page may be tuned in later updates. Questions or bugs: ask in our <a href="https://discord.gg/8zEcfuR9n">Discord</a>. See also: <a href="../enchant/">Enchanting</a> · <a href="../uniques-sets/">Uniques and Sets</a>.</p>
+</div>
+
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Blackthorn Forge · Ashen Trials guide · updated 2026-12-11</span>
+    <nav aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../item-stats/">Rare Item Stats</a>
+      <a href="../uniques-sets/">Uniques and Sets</a>
+      <a href="../enchant/">Enchanting</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Service</a>
+      <a href="https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield">Google Play</a>
+      <a href="https://apps.apple.com/app/id6836858684">App Store</a>
+      <a href="https://discord.gg/8zEcfuR9n">Discord</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
