@@ -27,3 +27,11 @@ Site da co san: robots.txt, sitemap.xml, llms.txt, trang `/dark-fantasy-android-
 - **Reddit / itch.io / cong dong**: dang bai gioi thieu that (doc luat tung subreddit, khong spam, noi ro la ban phat trien). Moi bai dan link Google Play + link site tao backlink tu nhien.
 - Dang bai tu tu, tra loi comment; khong mua review / backlink.
 - Sau 2-4 tuan quay lai Search Console xem muc "Pages" (da index chua) va "Performance" (tu khoa nao hien).
+
+## 4. Luat khi sua website (nguoi dung chot 12/12/2026, Claude PHAI lam)
+- **Du lieu co cau truc (JSON-LD `<script type="application/ld+json">`)**: moi ngay gio (`uploadDate`, `datePublished`, `dateModified`, `startDate`...) ghi DU ngay + gio + mui gio ISO 8601, vd `2026-12-05T12:00:00Z`. KHONG ghi chi `2026-12-05` (12/12 Search Console bao 2 loi "uploadDate thieu mui gio" + "khong hop le"). Mui gio luon dung `Z` (gio quoc te), KHONG ghi `+07:00` (khong lo mui gio nguoi dung).
+- Sua xong JSON-LD: kiem JSON doc duoc (python `json.loads` tung khoi), them video / trang moi thi chay thu Rich Results Test (https://search.google.com/test/rich-results).
+- `privacy.html` / `terms.html`: sua ca ban tieng Anh LAN ban tieng Viet, doi ngay "Last updated" / "Cap nhat" ca 2 noi; noi dung phai khop dung nhung gi game lam that (vd mua trong ung dung, danh hieu ung ho hien khi choi chung).
+- Day xong (`git push`, deploy key) thi `curl` trang that kiem ban moi da len roi moi bao xong.
+- KHONG xoa `google357e3a5e25b4b31d.html` (mat quyen Search Console).
+- Search Console bao loi, sua xong: bao nguoi dung bam "Xac thuc ban sua loi" (Validate fix) tung dong loi.
