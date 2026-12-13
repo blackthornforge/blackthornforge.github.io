@@ -1,11 +1,30 @@
 # Ashes of Thornfield
 
-> Ashes of Thornfield is a free dark fantasy isometric action RPG for Android by Blackthorn Forge. Four classes (Warrior, Mage, Necromancer, Fighter), 25+ bosses, Normal/Nightmare/Hell difficulty, Set and Unique loot, gem sockets, offline single-player, co-op for up to 8 players (online or same Wi-Fi) and a PvP Arena. Free, supported by optional rewarded ads. Android only; not on iOS. Independent game, not affiliated with Blizzard Entertainment or Diablo.
+> Ashes of Thornfield is a free dark fantasy isometric action RPG for Android, iPhone and iPad by Blackthorn Forge, a small independent studio. Four classes (Warrior, Mage, Necromancer, Fighter), 25+ bosses, Normal / Nightmare / Hell difficulty, Set and Unique loot, gem sockets, offline single-player with no account, co-op for up to 8 players (online rooms or same Wi-Fi) and a PvP Arena. All classes and all content are free; it is supported by optional rewarded ads and optional supporter purchases. Independent game, not affiliated with Blizzard Entertainment or Diablo.
+
+## Quick facts
+- Genre: isometric action RPG (hack and slash, loot hunting), dark fantasy
+- Platforms: Android (Google Play), iPhone and iPad (App Store)
+- Price: free; all four classes included
+- Offline: yes, single-player works with no internet, no account and no login
+- Multiplayer: co-op for up to 8 players in online rooms or on the same Wi-Fi, plus a PvP Arena
+- Controls: touch (virtual joystick, auto-aim attack button, four skill buttons)
+- Progression: character level up to 99; skills trained to level 20 and up to 25 with gear; every 5 skill levels a skill changes its look and how it plays
+- Endgame: Ashen Reach zones, Ashen Trials (random vaults opened with Ash Cards, Weekly Trial with a leaderboard) and Ascension (a sixth skill tier)
+- Languages: English and Vietnamese
+- Cloud save: Google Play Games on Android, iCloud on iPhone and iPad
+- Developer: Blackthorn Forge (independent)
 
 ## Links
-- [Home](https://blackthornforge.github.io/): overview, screenshots, classes
-- [Game guide](https://blackthornforge.github.io/dark-fantasy-android-arpg/): gameplay, classes, loot, gems, co-op, FAQ
-- [Google Play](https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield): download
+- [Home](https://blackthornforge.github.io/): overview, trailer, screenshots, classes
+- [Game guide and FAQ](https://blackthornforge.github.io/dark-fantasy-android-arpg/): what the game is, classes, loot, gems, co-op, common questions
+- [Ashen Trials guide](https://blackthornforge.github.io/trials/): Ash Cards, going deeper or leaving, Weekly Trial, Ascension
+- [Item stats](https://blackthornforge.github.io/item-stats/): which stats can roll on each item slot
+- [Uniques and Sets](https://blackthornforge.github.io/uniques-sets/): list of Unique and Set items
+- [Enchanting](https://blackthornforge.github.io/enchant/): how enchanting at the blacksmith works and what it costs
+- [Google Play](https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield): Android download
+- [App Store](https://apps.apple.com/app/id6836858684): iPhone and iPad download
+- [Discord](https://discord.gg/8zEcfuR9n): community and patch notes
 - [Privacy Policy](https://blackthornforge.github.io/privacy.html)
 - [Terms of Service](https://blackthornforge.github.io/terms.html)
 
