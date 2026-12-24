@@ -1,14 +1,15 @@
 # Ashes of Thornfield
 
-> Ashes of Thornfield is a free dark fantasy isometric action RPG for Android, iPhone and iPad by Blackthorn Forge, a small independent studio. Four classes (Warrior, Mage, Necromancer, Fighter), 25+ bosses, Normal / Nightmare / Hell difficulty, Set and Unique loot, gem sockets, offline single-player with no account, co-op for up to 8 players (online rooms or same Wi-Fi) and a PvP Arena. All classes and all content are free; it is supported by optional rewarded ads and optional supporter purchases. Independent game, not affiliated with Blizzard Entertainment or Diablo.
+> Ashes of Thornfield is a free dark fantasy isometric action RPG for Android, iPhone and iPad by Blackthorn Forge, a small independent studio. Five classes (Warrior, Mage, Necromancer, Fighter, Archer), 25+ bosses, Normal / Nightmare / Hell difficulty, Set and Unique loot, gem sockets, offline single-player with no account, co-op for up to 8 players (online rooms or same Wi-Fi) and a PvP Arena. The game and four classes are free; the Archer is an optional class unlocked with a one-time purchase, or for free with 500 rewarded ad spins on the in-game Ashen Wheel. The game is supported by optional rewarded ads and optional in-app purchases. Independent game, not affiliated with Blizzard Entertainment or Diablo.
 
 ## Quick facts
 - Genre: isometric action RPG (hack and slash, loot hunting), dark fantasy
 - Platforms: Android (Google Play), iPhone and iPad (App Store)
-- Price: free; all four classes included
+- Price: free; Warrior, Mage, Necromancer and Fighter included. The Archer is optional: one-time purchase or 500 rewarded ad spins; not stronger than the free classes
+- In-app purchases: optional supporter items and the Archer class
 - Offline: yes, single-player works with no internet, no account and no login
 - Multiplayer: co-op for up to 8 players in online rooms or on the same Wi-Fi, plus a PvP Arena
-- Controls: touch (virtual joystick, auto-aim attack button, four skill buttons)
+- Controls: touch (virtual joystick, auto-aim attack button, four skill buttons holding up to eight skills)
 - Progression: character level up to 99; skills trained to level 20 and up to 25 with gear; every 5 skill levels a skill changes its look and how it plays
 - Endgame: Ashen Reach zones, Ashen Trials (random vaults opened with Ash Cards, Weekly Trial with a leaderboard) and Ascension (a sixth skill tier)
 - Languages: English and Vietnamese
@@ -27,6 +28,12 @@
 - [Discord](https://discord.gg/8zEcfuR9n): community and patch notes
 - [Privacy Policy](https://blackthornforge.github.io/privacy.html)
 - [Terms of Service](https://blackthornforge.github.io/terms.html)
+
+## Version 1.1.88 (December 2026)
+- New class: Archer, a ranged bow fighter with 10 skills and its own bows, quivers, Unique and Set items
+- Try Skills: preview every skill of a class before creating a hero
+- Red portal after the final boss of Act 3 that leads to the next difficulty
+- Smoother Ashen Trials, up to 15 heroes, and NPC dialogue and story in Vietnamese
 
 ## Version 1.0 (December 2026)
 - Ashen Trials: endgame vaults built from a random seed, opened with Ash Cards; go deeper for bigger rewards or leave with your loot; Weekly Trial with a leaderboard
