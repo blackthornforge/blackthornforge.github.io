@@ -9,6 +9,7 @@
 - In-app purchases: optional supporter items and the Archer class
 - Offline: yes, single-player works with no internet, no account and no login
 - Multiplayer: co-op for up to 8 players in online rooms or on the same Wi-Fi, plus a PvP Arena
+- World Boss: twice a day, up to 12 players (level 80+) online in one raid
 - Controls: touch (virtual joystick, auto-aim attack button, four skill buttons holding up to eight skills)
 - Progression: character level up to 99; skills trained to level 20 and up to 25 with gear; every 5 skill levels a skill changes its look and how it plays
 - Endgame: Ashen Reach zones, Ashen Trials (random vaults opened with Ash Cards, Weekly Trial with a leaderboard) and Ascension (a sixth skill tier)
