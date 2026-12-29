@@ -26,7 +26,7 @@
 - [Enchanting](https://blackthornforge.github.io/enchant/): how enchanting at the blacksmith works and what it costs
 - [Google Play](https://play.google.com/store/apps/details?id=com.phamtinh.ashesofthornfield): Android download
 - [App Store](https://apps.apple.com/app/id6836858684): iPhone and iPad download
-- [Discord](https://discord.gg/8zEcfuR9n): community and patch notes
+- [Discord](https://discord.gg/p57uWy2rbs): community and patch notes
 - [Privacy Policy](https://blackthornforge.github.io/privacy.html)
 - [Terms of Service](https://blackthornforge.github.io/terms.html)
 
